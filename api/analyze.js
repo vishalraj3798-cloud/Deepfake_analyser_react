@@ -196,10 +196,14 @@ module.exports = async function handler(req, res) {
             // Quota, permission or bad-key problems: this key will not work
             // for any model, so move straight to the next key.
             if (
-              [429, 403].includes(response.status) ||
-              (response.status === 400 && /api key|API_KEY_INVALID/i.test(errorText))
+              response.status === 403 ||
+              (response.status === 400 &&
+                /api key|API_KEY_INVALID/i.test(errorText))
             ) {
               continue keyloop;
+            }
+            if (response.status === 429) {
+              break; // quota is per model: try the next model first
             }
 
             // Model not available to this project: try the next model.
