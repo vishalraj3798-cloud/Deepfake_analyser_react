@@ -25,7 +25,7 @@ button:disabled { opacity: 0.4; cursor: not-allowed; }
 .top { position: sticky; top: 0; z-index: 20; background: rgba(14, 16, 20, 0.82); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
 .top .wrap { display: flex; flex-direction: row; align-items: center; justify-content: space-between; gap: 16px; min-height: 68px; padding: 10px 20px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; flex-shrink: 0; white-space: nowrap; font-weight: 600; letter-spacing: -0.2px; }
-.brand-mark { display: block; width: 38px; height: 38px; flex: 0 0 auto; filter: drop-shadow(0 0 7px rgba(240, 169, 62, 0.15)); }
+.brand-mark { display: block; width: 38px; height: 38px; flex: 0 0 auto; filter: drop-shadow(0 0 7px rgba(205, 130, 12, 0.7)); }
 .brand-wordmark { display: flex; flex-direction: column; gap: 4px; line-height: 1; white-space: nowrap; }
 .brand-title { font-size: 16px; font-weight: 800; letter-spacing: 0.035em; }
 .brand-title > span { color: var(--amber); }
