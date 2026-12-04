@@ -60,7 +60,7 @@ export default function HistoryPage({ onOpen }) {
           </button>
         ))}
         {total > 0 && (
-          <button className="btn push" style={{ color: "var(--amber" }} onClick={onClear}>Clear history</button>
+          <button className="btn push" style={{ color: "var(--red" }} onClick={onClear}>Clear history</button>
         )}
       </div>
 
