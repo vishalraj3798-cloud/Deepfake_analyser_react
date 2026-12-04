@@ -33,7 +33,7 @@ button:disabled { opacity: 0.4; cursor: not-allowed; }
 nav { display: flex; align-items: center; justify-content: flex-end; flex-wrap: nowrap; margin-left: auto; gap: 6px; }
 nav a { font: 500 12px var(--mono); color: var(--dim); padding: 7px 12px; border-radius: 6px; border: 1px solid transparent; transition: 0.2s; }
 nav a:hover { color: var(--text); border-color: var(--line); }
-nav a.on { color: var(--teal); border-color: var(--line); background: var(--panel); }
+nav a.on { color: var(--amber); border-color: var(--line); background: var(--panel); }
 
 /* ---------- Hero ---------- */
 .hero { padding: 64px 0 30px; text-align: center; }
